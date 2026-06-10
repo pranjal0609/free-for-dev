@@ -375,6 +375,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 ## Tools for Teams and Collaboration
 
+  * [CrispToolHub](https://crisptoolhub.com) — 65+ free browser-based tools including PDF toolkit, JSON formatter, Base64 encoder, UTM builder, color converter and password generator. No accoun required.
   * [3Cols](https://3cols.com/) - A free cloud-based code snippet manager for personal and collaborative code.
   * [BookmarkOS.com](https://bookmarkos.com) - Free all-on-one bookmark manager, tab manager, and task manager in a customizable online desktop with folder collaboration.
   * [Braid](https://www.braidchat.com/) - Chat app designed for teams. Free for public access group, unlimited users, history, and integrations. also, it provides a self-hostable open-source version.
@@ -1628,6 +1629,7 @@ Update Time, five active automations, webhooks.
 
 ## Other Free Resources
 
+  * [CrispToolHub](https://crisptoolhub.com) — 65+ free browser-based tools including PDF toolkit, JSON formatter, Base64 encoder, UTM builder, color converter and password generator. No accoun required.
   * [get.localhost.direct](https://get.localhost.direct) - A better `*.localhost.direct` Wildcard public CA signed SSL cert for localhost development with sub-domain support
   * [GitHub Education](https://education.github.com/pack) - Collection of free services for students. Registration required.
   * [Glob tester](https://globster.xyz/) - A website that allows you to design and test glob patterns. It also provides resources to learn glob patterns.
